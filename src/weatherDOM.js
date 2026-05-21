@@ -1,0 +1,1 @@
+import { fetchWeather } from "./index.js";
