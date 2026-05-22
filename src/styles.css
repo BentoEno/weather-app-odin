@@ -1,0 +1,168 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+svg {
+    width: 3rem;
+    aspect-ratio: 1/1;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #e8e4dc;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+input[type = "search"] {
+    width: 30ch;
+    font-size: 1.2rem;
+    border: 0;
+    padding: 4px 8px;
+}
+
+form {
+    background-color: white;
+    padding: .5rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+form:focus-within {
+    outline: solid 2px orange;
+}
+
+input:focus {
+    outline: none;
+}
+
+button {
+    border-radius: 50%;
+    border: solid 1px lightgray;
+    aspect-ratio: 1/1;
+    width: 4ch;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+button:hover {
+    background-color: orange;
+}
+
+/* Manipulated with JS */
+.precipProb {
+    background-color: white;
+    height: 2rem;
+    width: 500px;
+    border: solid rgb(224, 224, 224) 2px;
+    border-radius: 16px;
+    corner-shape: squircle;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1ch;
+}
+
+.precipProb img {
+    width: 24px;
+}
+
+.precipProb p {
+    font-weight: bold;
+    font-style: oblique;
+}
+
+.today {
+    width: 500px;
+    height: 250px;
+    background-color: white;
+    border-radius: 16px;
+    corner-shape: squircle;
+    display: grid;
+    grid-template: 2rem 1fr 3fr 2rem / 2fr 3fr;
+    grid-template-areas: 
+    "location location"
+    "img condition"
+    "img temp"
+    "localtime localtime";
+    padding: 1rem 1rem 1rem 1.5rem;
+    align-items: center;
+}
+
+.today div {
+    grid-area: location;
+    font-style: italic;
+    font-weight: 600;
+}
+
+.today img {
+    grid-area: img;
+    width: 80%;
+}
+
+.today h1 {
+    grid-area: condition;
+    font-size: 1.5rem;
+    align-items: start;
+}
+
+.today h2 {
+    grid-area: temp;
+    font-size: 5rem;
+    align-items: start;
+}
+
+.today p {
+    grid-area: localtime;
+    color: rgb(56, 56, 56);
+}
+
+/* snow */
+.precipProb.snow { background-color: #b8d4e8; color: #1e3a4a; }
+.today.snow { background-color: #b8d4e8; color: #1e3a4a; }
+body.snow { background-color: #d6e8f4; color: #1e3a4a; }
+
+/* rain */
+.precipProb.rain { background-color: #89aec8; color: #0f2a3d; }
+.today.rain { background-color: #89aec8; color: #0f2a3d; }
+body.rain { background-color: #b8d4e8; color: #0f2a3d; }
+
+/* fog */
+.precipProb.fog { background-color: #b0b8c1; color: #1a2226; }
+.today.fog { background-color: #b0b8c1; color: #1a2226; }
+body.fog { background-color: #d0d6db; color: #1a2226; }
+
+/* wind */
+.precipProb.wind { background-color: #a8cfe0; color: #0f2d3d; }
+.today.wind { background-color: #a8cfe0; color: #0f2d3d; }
+body.wind { background-color: #c8e2ef; color: #0f2d3d; }
+
+/* cloudy */
+.precipProb.cloudy { background-color: #a8b4c0; color: #1a2530; }
+.today.cloudy { background-color: #a8b4c0; color: #1a2530; }
+body.cloudy { background-color: #c8d0d8; color: #1a2530; }
+
+/* partly-cloudy */
+.precipProb.partly-cloudy-day { background-color: #c8cdd4; color: #1a2226; }
+.today.partly-cloudy-day { background-color: #c8cdd4; color: #1a2226; }
+body.partly-cloudy-day { background-color: #dde0e5; color: #1a2226; }
+
+.precipProb.partly-cloudy-night { background-color: #c8cdd4; color: #1a2226; }
+.today.partly-cloudy-night { background-color: #c8cdd4; color: #1a2226; }
+body.partly-cloudy-night { background-color: #dde0e5; color: #1a2226; }
+
+/* clear */
+.precipProb.clear-day { background-color: #e8c27a; color: #3d2200; }
+.today.clear-day { background-color: #e8c27a; color: #3d2200; }
+body.clear-day { background-color: #f2d8a8; color: #3d2200; }
+
+.precipProb.clear-night { background-color: #e8c27a; color: #3d2200; }
+.today.clear-night { background-color: #e8c27a; color: #3d2200; }
+body.clear-night { background-color: #f2d8a8; color: #3d2200; }

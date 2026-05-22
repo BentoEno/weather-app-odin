@@ -15,13 +15,15 @@ export async function fetchWeather(city) {
         const currentIcon = result.currentConditions.icon;
         const currentTime = result.currentConditions.datetime;
 
+        const todayPrecipProb = result.days[0].precipprob;
+        const todayIcon = result.days[0].icon;
         const todayCondition = result.days[0].conditions;
         const todayDescription = result.days[0].description;
         const todayDate = result.days[0].datetime;
         const todayTemp = result.days[0].temp;
         const todayTempMax = result.days[0].tempmax;
         const todayTempMin = result.days[0].tempmin;    
-        return {location, currentConditions, currentTemp, currentIcon, currentTime, todayCondition, todayDescription, todayDate, todayTemp, todayTempMax, todayTempMin} 
+        return {location, currentConditions, currentTemp, currentIcon, currentTime, todayPrecipProb, todayIcon, todayCondition, todayDescription, todayDate, todayTemp, todayTempMax, todayTempMin} 
     } catch (error) {
         console.log(error);
     }
